@@ -1,0 +1,54 @@
+:root {
+  /* =========================
+     Fonts
+     ========================= */
+  --font-heading-name: "JetBrains Mono";
+  --font-body-name: "Inter";
+
+  /* =========================
+     Background colors
+     ========================= */
+  --color-bg-50: #f8fafc;
+  --color-bg-100: #f1f5f9;
+  --color-bg-800: #1e293b;
+  --color-bg-900: #0f172a; /* Main dark bg */
+  --color-bg-950: #020617; /* Darker sections */
+
+  /* =========================
+     Primary (Neon Green)
+     ========================= */
+  --color-primary-400: #4ade80;
+  --color-primary-500: #22c55e;
+  --color-primary-600: #16a34a;
+  --color-primary-900: #14532d;
+
+  /* =========================
+     Secondary (VS Code Blue)
+     ========================= */
+  --color-secondary-400: #60a5fa;
+  --color-secondary-500: #3b82f6;
+  --color-secondary-600: #2563eb;
+  --color-secondary-900: #1e3a8a;
+
+  /* =========================
+     Accent
+     ========================= */
+  --color-accent-500: #d946ef;
+
+  /* =========================
+     Spacing
+     ========================= */
+  --space-base: 1rem;
+
+  /* =========================
+     Radius
+     ========================= */
+  --radius-small: 0.375rem;
+  --radius-large: 0.75rem;
+
+  /* =========================
+     Shadows
+     ========================= */
+  --shadow-custom: 0 10px 30px rgba(0, 0, 0, 0.4);
+  --shadow-custom-hover: 0 15px 45px rgba(0, 0, 0, 0.6);
+}
